@@ -9,6 +9,8 @@ parts:
         title: "Sartre Setup Fix"
       - file: 07_sartre_simulation_analysis_and_plots
         title: "Sartre J/ψ Simulation"
+      - file: 08_sartre_to_starlight_embedding_conversion
+        title: "Sartre to STARlight (TX) Conversion"
 
   - caption: "Official Sartre 2 Documentation"
     chapters:

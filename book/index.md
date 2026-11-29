@@ -22,6 +22,7 @@ The book is organized into two primary parts:
 - **[Setup README](README.md)**: How to install Sartre 2 and its dependencies and run the simulation.
 - **[Sartre Setup Fix](05_sartre_upc_kinematic_fix.md)**: What has to be done to fix the Sartre 2 to be able to run the simulation.
 - **[Sartre J/ψ Simulation](07_sartre_simulation_analysis_and_plots.ipynb)**: Main Jupyter Notebook that documents the simulation and post processes the results, producing plots and tables.
+- **[Sartre to STARlight (TX) Conversion](08_sartre_to_starlight_embedding_conversion.ipynb)**: Explains Michal Vranovský's embedding pipeline, the STAR `TX` ASCII format, and our streaming Python converter (`scripts/sartre_to_tx.py`) with live verification plots.
 
 #### Part 2: Official Sartre 2 Documentation
 - **[Sartre Interactive Documentation Portal](sartre_docs/01_sartre_html_portal.md)**: Gateway to the original Sartre 2 HTML documentation.
