@@ -17,7 +17,7 @@ parts:
       - file: graniitti_README.md
         title: "Graniitti Setup & Installation"
       - file: graniitti_elastic_baseline
-        title: "Graniitti Stage 1: Elastic J/ψ Baseline"
+        title: "Graniitti I Elastic only"
 
   - caption: "Official Sartre 2 Documentation"
     chapters:
