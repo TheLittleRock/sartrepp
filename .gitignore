@@ -37,3 +37,21 @@ _build/
 .vscode/
 .idea/
 install-agy.sh
+
+# GRANIITTI v1.5 directories and event files
+graniitti_src/
+graniitti_local/
+*.hepmc3
+*.hepmc2
+*.lhe
+*.npz
+*.vgrid
+
+# Random materials and notes
+michal_vranovsky_analysis_guide.md
+misc.ipynb
+electron_pt_cuts_analysis.ipynb
+
+# Unwanted scripts
+build_graniitti_stage1_nb.py
+electron_pt_cuts_analysis.py

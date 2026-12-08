@@ -1,0 +1,356 @@
+$ ./bin/gr -i /home/thelittlerock/sartrepp/simulation/graniitti/star510_gp_el_noscreen.json 
+
+--------------------------------------------------------------------------
+.``````````````````````     ````   ``                        ``   ```   ``
+.```..````````````    ` ``          `                             ``    ``
+.``..:``````````` ```.``````.`.```                                 `    ``
+.``.`.```````   ````     ``-.```.````                               ``` ``
+..-.`-.``    `.`   `..``---/--.......``                      `````````````
+..:..-.`````.`   `.--oys+ohms:..-.`..```                   ```````````````
+.-:.-...`..     .ooshydddddddh+::...``...               ``````````````````
+..-......       `yhhdhhmhddddmdy-...-...`                   ``````````````
+::::::.`    `    `--/ohdhdhddyo-`   `..`..                               `
+so/-.`  `.`.-````-...++/syhdho`        `..                               `
+``..--.:o-..--..-/-::-.-:/ohh/           `                            `` `
+`.-::-.:yyh/`--.`s+ohso:/shhd:                                      ``  `-
+.:/-s+o+syhs--:/-..-oydyshhhho`                                 ````` ``./
+.-+:-+shhhys+ysyh//sshyy/:oohyo.```````` `````` ````````````...::..  `.-oh
+-..-..:/+shhhyhhhyhysso.   ``:ys:----............------:::::++oo-  `.-:ohd
+--+:--//:::/+oyyshhs+`   ``   .+so+++++++++++/-://+++++++++o+/-```-/yhhys+
+`/dysyhs/:::-:o+/-.`   `...    `..::+oooooo+:-``.:+oooo+/:-.```.:/ssso/.``
+``:oossso-.--.-.    ..`...`..`.``...`-/ossys+ssoso+ys:--..::/:/--.-//:```.
+```````` `   `-.` `....```...:++.`./o:+-:/-:://----...--.`-::::+ys/.`.:/sy
+```...-...`/...... ` `..`...`yo+:/o.:oshssy/.  ``  `.--.--:+sys+-` -+ossss
+``.//-/++-sh+-.-..`-`.-.--.- :hhho/+//:/yyyhhs+::+o+/++ssssso:.`-::oyssyyy
+`/yhoshhhh////++:.....`:yy+/...sddhs/:////:-/++ooo+oyssyoo:.`:/+oosssshddd
+`dddyhydhdyyddhddo``.+.`+/oyoh-..+yddho/-......--:----://+osyyhho++/--::/+
+/hddhmhmhmdmddhdds:+s+:+/-:++hhh//.-/++osssso++/-.````.-://::-.....`......
+
+
+GRANIITTI - Monte Carlo event generator for high energy diffraction
+
+Version 1.500 (beta) 30.09.2026
+<github.com/mieskolainen/graniitti>
+
+References: arXiv:1910.06300, arXiv:2304.06010 [hep-ph]
+
+(c) 2017-2026 Mikael Mieskolainen
+<mikael.mieskolainen@cern.ch>
+
+<opensource.org/licenses/GPL-3.0>
+<opensource.org/licenses/MIT>
+--------------------------------------------------------------------------
+Running on homoleserver (16 CORE / 30.26 GB RAM) at 2026-12-01 00:33:34 
+Path '/': size | used | free = 465.9 | 71.8 | 394.1 GB 
+Program path: /home/thelittlerock/sartrepp/graniitti_src
+Linux 7.0.0-34-generic #34-Ubuntu SMP PREEMPT_DYNAMIC Wed Sep  2 14:29:37 UTC 2026 x86_64
+--------------------------------------------------------------------------
+gr: Reading input: /home/thelittlerock/sartrepp/simulation/graniitti/star510_gp_el_noscreen.json
+id : RES
+[target] : [] 
+{arg} : 
+jpsi:1
+
+MPDG::ReadParticleData: Reading in PDG tables: [DONE]
+MFactorized:: [Constructor done]
+MProcess::SetLHAPDF: NNPDF31_lo_as_0118
+gra::resonance::Read: Reading RES/jpsi.json 
+{"C":-1,"MODELS":{"GP":{"BW":"fixed-width","FF_prod":{"Lambda2":2.0,"norm":"pole","type":"gaussian"},"FF_transfer":{"type":"none"},"[22,990]":{"CP":[true,true],"basis":"helicity","helicity":[[-1,0,0.030156601,0.0]]},"mass":3.0969,"phi":0.0,"width":9.29e-05},"MP":{"BW":"fixed-width","FF_prod":{"Lambda2":2.0,"norm":"pole","type":"gaussian"},"FF_transfer":{"type":"none"},"[22,991]":{"CP":[true,true],"Lambda":1.0,"basis":"helicity","helicity":[[-1,0,0.030156601,0.0]],"polarization":{"mode":"none"}},"mass":3.0969,"phi":0.0,"width":9.29e-05},"TP":{"FF_prod":{"type":"none"},"FF_transfer":{"type":"none"},"[22,995]":{"g_tensor":[0,0]},"mass":3.0969,"phi":0.0,"width":9.29e-05},"XP":{"BW":"fixed-width","FF_prod":{"Lambda2":2.0,"norm":"pole","type":"gaussian"},"FF_transfer":{"type":"none"},"[22,991]":{"CP":[true,true],"Lambda":1.0,"basis":"helicity","helicity":[[-1,0,0.030156601,0.0]]},"mass":3.0969,"phi":0.0,"width":9.29e-05}},"P":-1,"PDG":443,"name":"RES_jpsi","spinX2":2}
+[DONE]
+MProcess::SetBeamEnergies: beam: [p+, p+], steering energy = [255.0, 255.0] GeV
+MRegge::ReadParameters: [PARAM_REGGE]
+{"DECAY_BARRIERS":{"GP":false,"MP":false,"XP":false},"DERIVATIVE_FACTOR":{"GP":false,"MP":false,"XP":false},"EXCHANGES":[{"pdg":[990,991,993,995],"pole_spin":2,"role":"pomeron","soft_exchange":"P"},{"pdg":[9910,9915,9920,9925],"pole_spin":2,"role":"reggeon","soft_exchange":"R_f2"},{"pdg":[9930,9933,9940,9943],"pole_spin":1,"role":"reggeon","soft_exchange":"R_rho"},{"pdg":[9990,9991,9993,9997],"pole_spin":1,"role":"odderon","soft_exchange":"O"}],"FORWARD_VERTEX":{"GP":"helicity_residue","MP":"helicity_residue","XP":"helicity_residue"},"MP_FRAME":"CS","PARAM_CON":{"GP":{"[111,111]":[[990,990]],"[113,113]":[[990,990]],"[211,-211]":[[990,990],[990,9910],[9910,9910]],"[2112,-2112]":[[990,990]],"[2212,-2212]":[[990,990],[990,9910],[9910,9910]],"[311,-311]":[[990,990]],"[321,-321]":[[990,990],[990,9910],[9910,9910]],"[333,333]":[[990,990]]},"MP":{"[111,111]":[[995,995]],"[113,113]":[[995,995]],"[211,-211]":[[995,995],[995,9915],[9915,9915]],"[2112,-2112]":[[995,995]],"[2212,-2212]":[[995,995],[995,9915],[9915,9915]],"[311,-311]":[[995,995]],"[321,-321]":[[995,995],[995,9915],[9915,9915]],"[333,333]":[[995,995]]},"MULTI":{"FF_transfer_ext":true,"FF_transfer_int":false,"partitions":{"4":[[4],[2,2]],"6":[[6],[4,2],[2,2,2]]},"permutations":"auto","secondary_exchanges":false},"XP":{"[111,111]":[[995,995]],"[113,113]":[[995,995]],"[211,-211]":[[995,995],[995,9915],[9915,9915]],"[2112,-2112]":[[995,995]],"[2212,-2212]":[[995,995],[995,9915],[9915,9915]],"[311,-311]":[[995,995]],"[321,-321]":[[995,995],[995,9915],[9915,9915]],"[333,333]":[[995,995]]}},"PHOTON_VERTEX":{"GP":"EPA","MP":"EPA","XP":"EPA"},"TU_SIGN":{"GP":"auto","MP":"auto","XP":"auto"},"meson_trajectories":[[111,0.0,0.7],[211,0.0,0.7],[311,0.0,0.7],[321,0.0,0.7],[113,1.0,0.9],[333,1.0,0.9]],"omega":{"GP":0.6349881157252373,"MP":0.5,"XP":0.5},"photoprod":[[113,40.0,4.8717,1.0633,0.1771],[117,40.0,4.0,1.0654,0.233],[121,40.0,4.0,1.0654,0.233],[333,70.0,3.7113,1.08,0.25],[443,100.0,1.0906,1.197,0.1354],[100443,100.0,1.0906,1.197,0.1354],[553,100.0,1.0021,1.1143,0.06],[100553,100.0,1.0021,1.1143,0.06],[200553,100.0,1.0021,1.1143,0.06]],"photoprod_diss":[[113,40.0,0.2024,-0.156,4.81,8.5,0.0808,10.0],[333,94.0,0.3315,0.32,3.2622,9.5758,0.0808,29.7254],[443,90.0,0.2178,0.3972,1.8097,3.52,0.0808,10.0],[100443,90.0,0.2178,0.3972,1.8097,3.52,0.0808,10.0],[553,90.0,0.2178,0.0535,1.8097,3.52,0.0808,10.0],[100553,90.0,0.2178,0.0535,1.8097,3.52,0.0808,10.0],[200553,90.0,0.2178,0.0535,1.8097,3.52,0.0808,10.0]],"photoprod_diss_dlog":[[553,9.5908,-2.2004],[100553,9.5908,-2.2004],[200553,9.5908,-2.2004]],"photoprod_dlog":[[443,9.5908,2.2004],[100443,9.5908,2.2004]],"photoprod_eta_mode":"rotating","s0":1.0,"use_zeta":{"GP":true,"MP":true,"XP":true}}
+
+MRegge::ReadParameters: [PARAM_REGGE.PARAM_CON.MULTI]
+{"FF_transfer_ext":true,"FF_transfer_int":false,"partitions":{"4":[[4],[2,2]],"6":[[6],[4,2],[2,2,2]]},"permutations":"auto","secondary_exchanges":false}
+
+
+..........................................................................
+Amplitude initialization: Decay spin structure
+..........................................................................
+
+MHelicityConfig::ProcessHelicityStructure:
+Process: PDG = 443 [J/psi(1S)0] -> -11 [e+] 11 [e-] 
+Helicity couplings: DECAYS.json: [lambda1=-0.5, lambda2=-0.5, mag=0, phase=0]
+Helicity couplings: DECAYS.json: [lambda1=0.5, lambda2=0.5, mag=0, phase=0, generated=parity]
+Helicity couplings: DECAYS.json: [lambda1=0.5, lambda2=-0.5, mag=1, phase=0]
+Helicity couplings: DECAYS.json: [lambda1=-0.5, lambda2=0.5, mag=1, phase=0, generated=parity]
+
+gra::spin::ValidateDirectTMatrix: decay helicity decomposition
+
+[state 0 -> state 1 + state 2]
+ID | Role         | Crossed | PDG basis     | Helicity map | Type    | J   | P | C | PDG | Name    
+---+--------------+---------+---------------+--------------+---------+-----+---+---+-----+---------
+0  | mother state | no      | physical data | identity     | boson   | 1   | - | - | 443 | RES_jpsi
+1  | daughter 1   | no      | physical data | identity     | fermion | 1/2 | - |   | -11 | e+      
+2  | daughter 2   | no      | physical data | identity     | fermion | 1/2 | + |   | 11  | e-      
+
+Parity constraint: direct H must lie in the allowed JW parity subspace
+C-parity constraint: direct H must lie in the allowed JW C subspace
+
+Renormalizing input: sum |H_{lambda1,lambda2}|^2 = 2 => 1
+
+Equivalent LS coefficients from direct-helicity input:
+(l,s) | |alpha_eq| | arg(alpha_eq) | active
+------+------------+---------------+-------
+(0,1) | 0.816      | 0.000         | yes   
+(2,1) | 0.577      | 0.000         | yes   
+
+
+gra::spin::ValidateDirectTMatrix: direct helicity basis
+lambda1 | lambda2 | |H|   | arg(H) | allowed | set
+--------+---------+-------+--------+---------+----
+-0.5    | -0.5    | 0.000 | 0.000  | yes     | yes
+-0.5    | 0.5     | 0.707 | 0.000  | yes     | yes
+0.5     | -0.5    | 0.707 | 0.000  | yes     | yes
+0.5     | 0.5     | 0.000 | 0.000  | yes     | yes
+
+T matrix (direct reduced helicity basis, rows lambda1 x lambda2):
+Re:
+ 0.000,   0.707 
+ 0.707,   0.000 
+
+Im:
+ 0.000,   0.000 
+ 0.000,   0.000 
+
+Normalization verification:
+sum |H_{lambda1,lambda2}|^2 = 1, allowed JW subspace dimension = 2
+
+(Mass, Full width):                    (3.097E+00, 9.290E-05 GeV) 
+Branching ratio (BR) || Partial width: 5.971E-02 || 5.547E-06 GeV 
+Phase parameter (zeta):                0.000E+00 [rad] 
+=> Computed decay coupling             5.090E-02 x exp(i x 0.0) 
+=> Formula:                             g_decay = sqrt((p.spinX2 + 1) * BR * width / PS2(S))
+=> Tensor Pomeron decay couplings:     [ ]  
+..........................................................................
+
+..........................................................................
+Amplitude initialization: Production spin structure
+..........................................................................
+
+Production input[0]: [22, 990]
+Production channel[0]: [22, 990]
+Production channel[1]: [990, 22]
+
+
+Generic setup:
+
+Output file:            /home/thelittlerock/sartrepp/data/graniitti/stage1/star510_gp_el_noscreen
+Output format:          hepmc3
+Multithreading:         20
+Integrator:             VEGAS
+Number of events:       200000
+Parameter setup:        TUNE0
+Generation mode:        weighted
+
+InitMultiMemory: Generating unique seeds with 'method' = 'increment'
+InitMultiMemory: Note: for grid/HPC usage, use sufficiently large spacing between job (node) main seeds so incremented thread seeds do not overlap between jobs.
+
+Thread [  0] : RNG seed =   20261130 
+Thread [  1] : RNG seed =   20261231 
+Thread [  2] : RNG seed =   20261332 
+Thread [  3] : RNG seed =   20261433 
+Thread [  4] : RNG seed =   20261534 
+Thread [  5] : RNG seed =   20261635 
+Thread [  6] : RNG seed =   20261736 
+Thread [  7] : RNG seed =   20261837 
+Thread [  8] : RNG seed =   20261938 
+Thread [  9] : RNG seed =   20262039 
+Thread [ 10] : RNG seed =   20262140 
+Thread [ 11] : RNG seed =   20262241 
+Thread [ 12] : RNG seed =   20262342 
+Thread [ 13] : RNG seed =   20262443 
+Thread [ 14] : RNG seed =   20262544 
+Thread [ 15] : RNG seed =   20262645 
+Thread [ 16] : RNG seed =   20262746 
+Thread [ 17] : RNG seed =   20262847 
+Thread [ 18] : RNG seed =   20262948 
+Thread [ 19] : RNG seed =   20263049 
+
+
+Process setup:
+
+- Random seed:      20261130
+- Initial state:    [p+ p+]
+- Energies:         [255.0 255.0] GeV
+- Constituent CMS:   510.0 GeV
+- Process:          GP[RES]<F> [Analytic Regge helicity amplitudes | G-Pomeron | card | ]
+
+Subprocess setup:
+
+- Pomeron loop screening:  false
+- Final state:             e+ e-
+- Proton N* excitation:    0  <elastic>
+
+
+-----------EL--------->
+           ||          
+           ||          
+           xx--------->
+           ||          
+           ||          
+-----------EL--------->
+
+
+Generation cuts:
+
+- Rap : System rapidity     [min, max] = [-2.50, 2.50]     	(user) 
+- M   : System mass         [min, max] = [3.00, 3.20] GeV 	(user) 
+- Pt  : Forward leg         [min, max] = [0.00, 2.50] GeV 	(fixed/user) 
+--------------------------------------------------------------------------
+
+Fiducial cuts:
+
+- Not active
+
+PDG based
+- no cuts
+--------------------------------------------------------------------------
+
+Extra custom fiducial cuts:
+
+- Not active
+--------------------------------------------------------------------------
+
+VETO cuts:
+
+- Not active
+--------------------------------------------------------------------------
+
+Central system final state tree:
+
+\-->  M = 5.11E-04, W = 0.00E+00 (GeV) [<tau> = 0.0E+00 s] PDG = [-11 | e+] [Q= 1, J=1/2] 
+\-->  M = 5.11E-04, W = 0.00E+00 (GeV) [<tau> = 0.0E+00 s] PDG = [ 11 | e-] [Q=-1, J=1/2] 
+
+Final state symmetry factor (1/S = 1/1) applied at cross section level
+--------------------------------------------------------------------------
+
+VEGAS adaptation (minimum 8, maximum 30 rounds): 
+
+- dimension = 6
+- bins = 128
+- alpha = 1.25
+- ncall = 50000
+- rounds = 8
+- debug = -1
+- uniform_mix = 0.05
+- min_support = 10
+- max_support_calls = 1000000
+- max_rounds = 30
+- convergence_window = 3
+- ess_rel_tolerance = 0.1000
+- best_grid_choice = best
+- automatic_convergence = true
+
+[34.7 MB] round: 1/30 [ESS/N = 0.0000, support 50000/50000],  0.0 min ~ 3.1E+05 Hz 
+[34.7 MB] round: 2/30 [ESS/N = 0.0015, support 50000/50000],  0.0 min ~ 3.2E+05 Hz 
+[34.7 MB] round: 3/30 [ESS/N = 0.0196, support 50000/50000],  0.0 min ~ 3.2E+05 Hz 
+[34.7 MB] round: 4/30 [ESS/N = 0.1819, support 50000/50000],  0.0 min ~ 3.2E+05 Hz 
+[34.7 MB] round: 5/30 [ESS/N = 0.3503, support 50000/50000],  0.0 min ~ 3.2E+05 Hz 
+[34.7 MB] round: 6/30 [ESS/N = 0.4239, support 50000/50000],  0.0 min ~ 3.2E+05 Hz 
+[34.7 MB] round: 7/30 [ESS/N = 0.4283, support 50000/50000],  0.0 min ~ 3.2E+05 Hz 
+[34.7 MB] round: 8/30 [ESS/N = 0.4433, support 50000/50000],  0.0 min ~ 3.2E+05 Hz 
+VEGAS:: adaptation converged after 8 rounds, retaining best ESS/N = 0.4433 grid from round 8
+--------------------------------------------------------------------------
+VEGAS integration:
+
+- dimension = 6
+- bins = 128
+- debug = -1
+- uniform_mix = 0.05
+- min_samples = 200000
+- max_samples = 100000000
+- precision = 0.005
+--------------------------------------------------------------------------
+
+VEGAS:: integration criteria reached after 200000 samples
+==========================================================================
+MC cross section summary:
+
+Fiducial cross section:    [4.061E-10 +- 1.030E-12] barn
+Sampling uncertainty:     0.254 %
+Reduced integration chi2: 0.960
+
+
+Analytic phase space volume:      3.979E-02 +- 0.000E+00 
+RATIO: MC/analytic:               1.000000 
+
+{1->2 LIPS}:                      3.979E-02 +- 0.000E+00  [ACTIVE part of integral / (2PI)]
+
+
+{2->3 cross section ~=~ [2->4 / (1->2 LIPS) x 2PI]}:       6.412E-08 
+
+** Remember to use &> operator instead of -> for phase space isolation ** 
+
+--------------------------------------------------------------------------
+
+Integration statistics:
+
+Performance                         Value  Unit
+-----------------------------  ----------  ----
+Integration samples                200000
+Integration runtime                  1.89  s
+Integrand sampling frequency     1.06E+05  Hz
+
+Sampling                              Mean  Std / mean  Min positive     Maximum     ESS / N
+------------------------------  ----------  ----------  ------------  ----------  ----------
+Integrand f(x)                   1.079E-05   1.721E+00     2.077E-57   1.604E-04           -
+Proposal density q(x)            2.427E+04   1.336E+00     5.000E-02   5.799E+05           -
+Importance weight f(x) / q(x)    4.061E-10   1.135E+00     4.155E-56   2.569E-08   4.372E-01
+
+Event flow                  Passing rate  Denominator
+--------------------------  ------------  ---------------------
+Kinematics                     1.000E+00  all evaluations
+Fiducial cuts                  1.000E+00  passed kinematics
+Veto cuts                      1.000E+00  passed fiducial cuts
+Amplitude                      1.000E+00  amplitude evaluations
+--------------------------  ------------  ---------------------
+Total                          1.000E+00  all evaluations
+
+Failures                    Failure rate  Denominator
+--------------------------  ------------  ---------------------
+Amplitude                      0.000E+00  amplitude evaluations
+Technical                      0.000E+00  all evaluations
+
+
+** All values include phase space generation and fiducial (+ veto) cuts ** 
+==========================================================================
+MGraniitti::SaveVGRID: Saved MC integrator state to /home/thelittlerock/sartrepp/data/graniitti/stage1/star510_gp_el_noscreen.vgrid
+
+Event generation:
+
+Output file:            /home/thelittlerock/sartrepp/data/graniitti/stage1/star510_gp_el_noscreen
+Output format:          hepmc3
+Multithreading:         20
+Integrator:             VEGAS
+Number of events:       200000
+Parameter setup:        TUNE0
+Generation mode:        weighted
+
+==========================================================================
+<NOTICE>
+
+ZZZ    ZZ  ZZZZZZ  ZZZZZZZZ ZZ ZZZZZZ ZZZZZZZ  
+ZZZZ   ZZ ZZ    ZZ    ZZ    ZZ ZZ     ZZ       
+ZZ ZZ  ZZ ZZ    ZZ    ZZ    ZZ ZZ     ZZZZZ    
+ZZ  ZZ ZZ ZZ    ZZ    ZZ    ZZ ZZ     ZZ       
+ZZ   ZZZZ  ZZZZZZ     ZZ    ZZ ZZZZZZ ZZZZZZZ  
+
+You did WEIGHTED event generation:
+
+
+Effective Sample Size:    9.008e+04 [(sum_i w_i)^2 / sum_i w_i^2] 
+Relative ESS:             0.4504 (9.008e+04 / 200000) 
+
+Generation efficiency:    1 (200000 / 200000) 
+Weight overflow:          0.000E+00 (0 / 200000) 
+Generation runtime:       8.15 sec 
+Generation frequency:     2.46E+04 Hz 
+
+Outputfile size:          0.255 GB [/home/thelittlerock/sartrepp/data/graniitti/stage1/star510_gp_el_noscreen.hepmc3] 
+==========================================================================
+
+MGraniitti::SaveVGRID: Saved MC integrator state to /home/thelittlerock/sartrepp/data/graniitti/stage1/star510_gp_el_noscreen.vgrid
+[gr: done]
+~MGraniitti [DONE]

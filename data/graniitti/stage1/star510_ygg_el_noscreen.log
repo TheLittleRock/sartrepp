@@ -1,0 +1,269 @@
+$ ./bin/gr -i /home/thelittlerock/sartrepp/simulation/graniitti/star510_ygg_el_noscreen.json 
+
+--------------------------------------------------------------------------
+.``````````````````````     ````   ``                        ``   ```   ``
+.```..````````````    ` ``          `                             ``    ``
+.``..:``````````` ```.``````.`.```                                 `    ``
+.``.`.```````   ````     ``-.```.````                               ``` ``
+..-.`-.``    `.`   `..``---/--.......``                      `````````````
+..:..-.`````.`   `.--oys+ohms:..-.`..```                   ```````````````
+.-:.-...`..     .ooshydddddddh+::...``...               ``````````````````
+..-......       `yhhdhhmhddddmdy-...-...`                   ``````````````
+::::::.`    `    `--/ohdhdhddyo-`   `..`..                               `
+so/-.`  `.`.-````-...++/syhdho`        `..                               `
+``..--.:o-..--..-/-::-.-:/ohh/           `                            `` `
+`.-::-.:yyh/`--.`s+ohso:/shhd:                                      ``  `-
+.:/-s+o+syhs--:/-..-oydyshhhho`                                 ````` ``./
+.-+:-+shhhys+ysyh//sshyy/:oohyo.```````` `````` ````````````...::..  `.-oh
+-..-..:/+shhhyhhhyhysso.   ``:ys:----............------:::::++oo-  `.-:ohd
+--+:--//:::/+oyyshhs+`   ``   .+so+++++++++++/-://+++++++++o+/-```-/yhhys+
+`/dysyhs/:::-:o+/-.`   `...    `..::+oooooo+:-``.:+oooo+/:-.```.:/ssso/.``
+``:oossso-.--.-.    ..`...`..`.``...`-/ossys+ssoso+ys:--..::/:/--.-//:```.
+```````` `   `-.` `....```...:++.`./o:+-:/-:://----...--.`-::::+ys/.`.:/sy
+```...-...`/...... ` `..`...`yo+:/o.:oshssy/.  ``  `.--.--:+sys+-` -+ossss
+``.//-/++-sh+-.-..`-`.-.--.- :hhho/+//:/yyyhhs+::+o+/++ssssso:.`-::oyssyyy
+`/yhoshhhh////++:.....`:yy+/...sddhs/:////:-/++ooo+oyssyoo:.`:/+oosssshddd
+`dddyhydhdyyddhddo``.+.`+/oyoh-..+yddho/-......--:----://+osyyhho++/--::/+
+/hddhmhmhmdmddhdds:+s+:+/-:++hhh//.-/++osssso++/-.````.-://::-.....`......
+
+
+GRANIITTI - Monte Carlo event generator for high energy diffraction
+
+Version 1.500 (beta) 30.09.2026
+<github.com/mieskolainen/graniitti>
+
+References: arXiv:1910.06300, arXiv:2304.06010 [hep-ph]
+
+(c) 2017-2026 Mikael Mieskolainen
+<mikael.mieskolainen@cern.ch>
+
+<opensource.org/licenses/GPL-3.0>
+<opensource.org/licenses/MIT>
+--------------------------------------------------------------------------
+Running on homoleserver (16 CORE / 30.26 GB RAM) at 2026-12-01 00:34:50 
+Path '/': size | used | free = 465.9 | 72.3 | 393.5 GB 
+Program path: /home/thelittlerock/sartrepp/graniitti_src
+Linux 7.0.0-34-generic #34-Ubuntu SMP PREEMPT_DYNAMIC Wed Sep  2 14:29:37 UTC 2026 x86_64
+--------------------------------------------------------------------------
+gr: Reading input: /home/thelittlerock/sartrepp/simulation/graniitti/star510_ygg_el_noscreen.json
+MPDG::ReadParticleData: Reading in PDG tables: [DONE]
+MFactorized:: [Constructor done]
+MProcess::SetLHAPDF: NNPDF31_lo_as_0118
+MProcess::SetBeamEnergies: beam: [p+, p+], steering energy = [255.0, 255.0] GeV
+
+Generic setup:
+
+Output file:            /home/thelittlerock/sartrepp/data/graniitti/stage1/star510_ygg_el_noscreen
+Output format:          hepmc3
+Multithreading:         20
+Integrator:             VEGAS
+Number of events:       200000
+Parameter setup:        TUNE0
+Generation mode:        weighted
+
+InitMultiMemory: Generating unique seeds with 'method' = 'increment'
+InitMultiMemory: Note: for grid/HPC usage, use sufficiently large spacing between job (node) main seeds so incremented thread seeds do not overlap between jobs.
+
+Thread [  0] : RNG seed =   20261130 
+Thread [  1] : RNG seed =   20261231 
+Thread [  2] : RNG seed =   20261332 
+Thread [  3] : RNG seed =   20261433 
+Thread [  4] : RNG seed =   20261534 
+Thread [  5] : RNG seed =   20261635 
+Thread [  6] : RNG seed =   20261736 
+Thread [  7] : RNG seed =   20261837 
+Thread [  8] : RNG seed =   20261938 
+Thread [  9] : RNG seed =   20262039 
+Thread [ 10] : RNG seed =   20262140 
+Thread [ 11] : RNG seed =   20262241 
+Thread [ 12] : RNG seed =   20262342 
+Thread [ 13] : RNG seed =   20262443 
+Thread [ 14] : RNG seed =   20262544 
+Thread [ 15] : RNG seed =   20262645 
+Thread [ 16] : RNG seed =   20262746 
+Thread [ 17] : RNG seed =   20262847 
+Thread [ 18] : RNG seed =   20262948 
+Thread [ 19] : RNG seed =   20263049 
+
+
+Process setup:
+
+- Random seed:      20261130
+- Initial state:    [p+ p+]
+- Energies:         [255.0 255.0] GeV
+- Constituent CMS:   510.0 GeV
+- Process:          ygg[jpsi]<F> [Photoproduced vector meson | JMRT | ygg | ]
+
+Subprocess setup:
+
+- Pomeron loop screening:  false
+- Final state:             e+ e-
+- Proton N* excitation:    0  <elastic>
+
+
+-----------EL--------->
+           ||          
+           ||          
+           xx--------->
+           ||          
+           ||          
+-----------EL--------->
+
+
+Generation cuts:
+
+- Rap : System rapidity     [min, max] = [-2.50, 2.50]     	(user) 
+- M   : System mass         [min, max] = [3.00, 3.20] GeV 	(user) 
+- Pt  : Forward leg         [min, max] = [0.00, 2.50] GeV 	(fixed/user) 
+--------------------------------------------------------------------------
+
+Fiducial cuts:
+
+- Not active
+
+PDG based
+- no cuts
+--------------------------------------------------------------------------
+
+Extra custom fiducial cuts:
+
+- Not active
+--------------------------------------------------------------------------
+
+VETO cuts:
+
+- Not active
+--------------------------------------------------------------------------
+
+Central system final state tree:
+
+\-->  M = 5.11E-04, W = 0.00E+00 (GeV) [<tau> = 0.0E+00 s] PDG = [-11 | e+] [Q= 1, J=1/2] 
+\-->  M = 5.11E-04, W = 0.00E+00 (GeV) [<tau> = 0.0E+00 s] PDG = [ 11 | e-] [Q=-1, J=1/2] 
+
+Final state symmetry factor (1/S = 1/1) applied at cross section level
+--------------------------------------------------------------------------
+
+VEGAS adaptation (minimum 8, maximum 30 rounds): 
+
+- dimension = 6
+- bins = 128
+- alpha = 1.25
+- ncall = 50000
+- rounds = 8
+- debug = -1
+- uniform_mix = 0.05
+- min_support = 10
+- max_support_calls = 1000000
+- max_rounds = 30
+- convergence_window = 3
+- ess_rel_tolerance = 0.1000
+- best_grid_choice = best
+- automatic_convergence = true
+
+[33.8 MB] round: 1/30 [ESS/N = 0.0000, support 50000/50000],  0.0 min ~ 3.4E+04 Hz 
+[33.7 MB] round: 2/30 [ESS/N = 0.0013, support 50000/50000],  0.0 min ~ 3.4E+04 Hz 
+[33.7 MB] round: 3/30 [ESS/N = 0.0210, support 50000/50000],  0.1 min ~ 3.5E+04 Hz 
+[33.7 MB] round: 4/30 [ESS/N = 0.1743, support 50000/50000],  0.1 min ~ 3.5E+04 Hz 
+[33.7 MB] round: 5/30 [ESS/N = 0.3508, support 50000/50000],  0.1 min ~ 3.5E+04 Hz 
+[33.7 MB] round: 6/30 [ESS/N = 0.4333, support 50000/50000],  0.1 min ~ 3.5E+04 Hz 
+[33.7 MB] round: 7/30 [ESS/N = 0.4463, support 50000/50000],  0.2 min ~ 3.5E+04 Hz 
+[33.7 MB] round: 8/30 [ESS/N = 0.4533, support 50000/50000],  0.2 min ~ 3.5E+04 Hz 
+VEGAS:: adaptation converged after 8 rounds, retaining best ESS/N = 0.4533 grid from round 8
+--------------------------------------------------------------------------
+VEGAS integration:
+
+- dimension = 6
+- bins = 128
+- debug = -1
+- uniform_mix = 0.05
+- min_samples = 200000
+- max_samples = 100000000
+- precision = 0.005
+--------------------------------------------------------------------------
+[33.7 MB] xs: 3.847E-10, err: 0.00419 [chi2/dof =  0.83, ESS/N = 0.4484],  0.2 min ~ 5.1E+03 Hz 
+[33.7 MB] xs: 3.854E-10, err: 0.00296 [chi2/dof =  1.02, ESS/N = 0.4489],  0.3 min ~ 8.8E+03 Hz 
+
+VEGAS:: integration criteria reached after 200000 samples
+==========================================================================
+MC cross section summary:
+
+Fiducial cross section:    [3.855E-10 +- 9.647E-13] barn
+Sampling uncertainty:     0.250 %
+Reduced integration chi2: 1.041
+
+
+Analytic phase space volume:      3.979E-02 +- 0.000E+00 
+RATIO: MC/analytic:               1.000000 
+
+{1->2 LIPS}:                      3.979E-02 +- 0.000E+00  [ACTIVE part of integral / (2PI)]
+--------------------------------------------------------------------------
+
+Integration statistics:
+
+Performance                         Value  Unit
+-----------------------------  ----------  ----
+Integration samples                200000
+Integration runtime                 17.88  s
+Integrand sampling frequency     1.12E+04  Hz
+
+Sampling                              Mean  Std / mean  Min positive     Maximum     ESS / N
+------------------------------  ----------  ----------  ------------  ----------  ----------
+Integrand f(x)                   1.183E-05   1.701E+00     1.977E-57   1.676E-04           -
+Proposal density q(x)            2.863E+04   1.342E+00     5.000E-02   3.833E+05           -
+Importance weight f(x) / q(x)    3.855E-10   1.119E+00     3.954E-56   2.255E-08   4.440E-01
+
+Event flow                  Passing rate  Denominator
+--------------------------  ------------  ---------------------
+Kinematics                     1.000E+00  all evaluations
+Fiducial cuts                  1.000E+00  passed kinematics
+Veto cuts                      1.000E+00  passed fiducial cuts
+Amplitude                      1.000E+00  amplitude evaluations
+--------------------------  ------------  ---------------------
+Total                          1.000E+00  all evaluations
+
+Failures                    Failure rate  Denominator
+--------------------------  ------------  ---------------------
+Amplitude                      0.000E+00  amplitude evaluations
+Technical                      0.000E+00  all evaluations
+
+
+** All values include phase space generation and fiducial (+ veto) cuts ** 
+==========================================================================
+MGraniitti::SaveVGRID: Saved MC integrator state to /home/thelittlerock/sartrepp/data/graniitti/stage1/star510_ygg_el_noscreen.vgrid
+
+Event generation:
+
+Output file:            /home/thelittlerock/sartrepp/data/graniitti/stage1/star510_ygg_el_noscreen
+Output format:          hepmc3
+Multithreading:         20
+Integrator:             VEGAS
+Number of events:       200000
+Parameter setup:        TUNE0
+Generation mode:        weighted
+
+==========================================================================
+<NOTICE>
+
+ZZZ    ZZ  ZZZZZZ  ZZZZZZZZ ZZ ZZZZZZ ZZZZZZZ  
+ZZZZ   ZZ ZZ    ZZ    ZZ    ZZ ZZ     ZZ       
+ZZ ZZ  ZZ ZZ    ZZ    ZZ    ZZ ZZ     ZZZZZ    
+ZZ  ZZ ZZ ZZ    ZZ    ZZ    ZZ ZZ     ZZ       
+ZZ   ZZZZ  ZZZZZZ     ZZ    ZZ ZZZZZZ ZZZZZZZ  
+
+You did WEIGHTED event generation:
+
+
+Effective Sample Size:    9.16e+04 [(sum_i w_i)^2 / sum_i w_i^2] 
+Relative ESS:             0.458 (9.16e+04 / 200000) 
+
+Generation efficiency:    1 (200000 / 200000) 
+Weight overflow:          0.000E+00 (0 / 200000) 
+Generation runtime:       10.02 sec 
+Generation frequency:     2.00E+04 Hz 
+
+Outputfile size:          0.263 GB [/home/thelittlerock/sartrepp/data/graniitti/stage1/star510_ygg_el_noscreen.hepmc3] 
+==========================================================================
+
+MGraniitti::SaveVGRID: Saved MC integrator state to /home/thelittlerock/sartrepp/data/graniitti/stage1/star510_ygg_el_noscreen.vgrid
+[gr: done]
+~MGraniitti [DONE]

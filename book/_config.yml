@@ -1,4 +1,4 @@
-title: "Analysis of J/ψ Photoproduction in p+p Collisions at √s = 510 GeV with Sartre"
+title: "Analysis of J/ψ Photoproduction in p+p Collisions at √s = 510 GeV"
 author: "Štěpán Skalka"
 
 repository:
@@ -18,7 +18,7 @@ html:
       <b>Master Thesis Project</b><br>
       Author: <b>Štěpán Skalka</b><br>
       CTU in Prague & STAR Experiment<br>
-      Sartre 2 UPC Event Generator
+      Sartre 2 & GRANIITTI v1.5
     </div>
 
 sphinx:

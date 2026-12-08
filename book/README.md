@@ -8,7 +8,7 @@
 
 ---
 
-## Executive Summary & Physics Context
+## Physics Context
 
 This repository hosts the simulation, analysis, and documentation pipeline for the Master Thesis project studying central exclusive $J/\psi \rightarrow e^+e^-$ photoproduction in proton-proton ($p+p$) Ultra-Peripheral Collisions (UPCs) at the Relativistic Heavy Ion Collider (RHIC) with center-of-mass energy $\sqrt{s} = 510\text{ GeV}$.
 

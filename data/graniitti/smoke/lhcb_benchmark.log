@@ -1,0 +1,389 @@
+$ ./bin/gr -i icepack/PHOTOPROD/LHCb_1277076/jpsi/gencard.json -w true -l true -n 10000 -o /home/thelittlerock/sartrepp/data/graniitti/smoke/lhcb_benchmark 
+
+--------------------------------------------------------------------------
+.``````````````````````     ````   ``                        ``   ```   ``
+.```..````````````    ` ``          `                             ``    ``
+.``..:``````````` ```.``````.`.```                                 `    ``
+.``.`.```````   ````     ``-.```.````                               ``` ``
+..-.`-.``    `.`   `..``---/--.......``                      `````````````
+..:..-.`````.`   `.--oys+ohms:..-.`..```                   ```````````````
+.-:.-...`..     .ooshydddddddh+::...``...               ``````````````````
+..-......       `yhhdhhmhddddmdy-...-...`                   ``````````````
+::::::.`    `    `--/ohdhdhddyo-`   `..`..                               `
+so/-.`  `.`.-````-...++/syhdho`        `..                               `
+``..--.:o-..--..-/-::-.-:/ohh/           `                            `` `
+`.-::-.:yyh/`--.`s+ohso:/shhd:                                      ``  `-
+.:/-s+o+syhs--:/-..-oydyshhhho`                                 ````` ``./
+.-+:-+shhhys+ysyh//sshyy/:oohyo.```````` `````` ````````````...::..  `.-oh
+-..-..:/+shhhyhhhyhysso.   ``:ys:----............------:::::++oo-  `.-:ohd
+--+:--//:::/+oyyshhs+`   ``   .+so+++++++++++/-://+++++++++o+/-```-/yhhys+
+`/dysyhs/:::-:o+/-.`   `...    `..::+oooooo+:-``.:+oooo+/:-.```.:/ssso/.``
+``:oossso-.--.-.    ..`...`..`.``...`-/ossys+ssoso+ys:--..::/:/--.-//:```.
+```````` `   `-.` `....```...:++.`./o:+-:/-:://----...--.`-::::+ys/.`.:/sy
+```...-...`/...... ` `..`...`yo+:/o.:oshssy/.  ``  `.--.--:+sys+-` -+ossss
+``.//-/++-sh+-.-..`-`.-.--.- :hhho/+//:/yyyhhs+::+o+/++ssssso:.`-::oyssyyy
+`/yhoshhhh////++:.....`:yy+/...sddhs/:////:-/++ooo+oyssyoo:.`:/+oosssshddd
+`dddyhydhdyyddhddo``.+.`+/oyoh-..+yddho/-......--:----://+osyyhho++/--::/+
+/hddhmhmhmdmddhdds:+s+:+/-:++hhh//.-/++osssso++/-.````.-://::-.....`......
+
+
+GRANIITTI - Monte Carlo event generator for high energy diffraction
+
+Version 1.500 (beta) 30.09.2026
+<github.com/mieskolainen/graniitti>
+
+References: arXiv:1910.06300, arXiv:2304.06010 [hep-ph]
+
+(c) 2017-2026 Mikael Mieskolainen
+<mikael.mieskolainen@cern.ch>
+
+<opensource.org/licenses/GPL-3.0>
+<opensource.org/licenses/MIT>
+--------------------------------------------------------------------------
+Running on homoleserver (16 CORE / 30.26 GB RAM) at 2026-12-01 00:26:48 
+Path '/': size | used | free = 465.9 | 71.8 | 394.1 GB 
+Program path: /home/thelittlerock/sartrepp/graniitti_src
+Linux 7.0.0-34-generic #34-Ubuntu SMP PREEMPT_DYNAMIC Wed Sep  2 14:29:37 UTC 2026 x86_64
+--------------------------------------------------------------------------
+gr: Reading input: icepack/PHOTOPROD/LHCb_1277076/jpsi/gencard.json
+MPDG::ReadParticleData: Reading in PDG tables: [DONE]
+MFactorized:: [Constructor done]
+MProcess::SetLHAPDF: NNPDF31_lo_as_0118
+MProcess::SetBeamEnergies: beam: [p+, p+], steering energy = [3500.0, 3500.0] GeV
+MEikonal::S3Constructor:
+MEikonalNumerics::ReadParameters: [NUMERICS_EIKONAL]
+{"CNI":{"FBIntegralMaxKT":15.0,"FBIntegralN":8000,"NumberKT2":8000,"TailIntegralN":8192,"interp_rel_tol":5e-05,"logKT2":true,"tail_max_qb":2048.0,"tail_order":8,"tail_split_qb":1.0},"FBIntegralMaxKT":15.0,"FBIntegralMinKT":1e-09,"FBIntegralN":8000,"LOOP_INTEGRAL":{"MaxLoopKT":1.25,"MinLoopKT":0.0,"NumberLoopKT":8,"NumberLoopPHI":8,"kT_integrator":"GL","log_kT":false,"phi_integrator":"Trap"},"MaxBT":7.0,"MaxKT2":10.0,"MinBT":1e-15,"MinKT2":1e-15,"NumberBT":8000,"NumberKT2":8000,"logBT":false,"logKT2":false,"strict_unitarity":false,"unitarity_tolerance":0.0001}
+
+After steering card override:
+- LOOP.kT_integrator  = GL
+- LOOP.phi_integrator = Trap
+- LOOP.log_kT       = 0
+- LOOP.NumberLoopKT  = 9
+- LOOP.NumberLoopPHI = 9
+
+Using 1-channel Eikonal model
+
+Eigenbasis orthogonal mixing matrix U:
+MMatrix << cout:  [1 x 1]
+1	
+
+
+Building full 1 x 1 pair eikonal Matrix
+  Born momentum table
+  Born momentum table [0%]
+  Born momentum table [10%]
+  Born momentum table [20%]
+  Born momentum table [30%]
+  Born momentum table [40%]
+  Born momentum table [50%]
+  Born momentum table [60%]
+  Born momentum table [70%]
+  Born momentum table [80%]
+  Born momentum table [90%]
+  Born momentum table [100%]
+  Born momentum table [DONE]
+  Impact-parameter transform and unitarization
+  Impact-parameter transform and unitarization [0%]
+  Impact-parameter transform and unitarization [10%]
+  Impact-parameter transform and unitarization [20%]
+  Impact-parameter transform and unitarization [30%]
+  Impact-parameter transform and unitarization [40%]
+  Impact-parameter transform and unitarization [50%]
+  Impact-parameter transform and unitarization [60%]
+  Impact-parameter transform and unitarization [70%]
+  Impact-parameter transform and unitarization [80%]
+  Impact-parameter transform and unitarization [90%]
+  Impact-parameter transform and unitarization [100%]
+  Impact-parameter transform and unitarization [DONE]
+  Momentum-space transform
+  Momentum-space transform [0%]
+  Momentum-space transform [10%]
+  Momentum-space transform [20%]
+  Momentum-space transform [30%]
+  Momentum-space transform [40%]
+  Momentum-space transform [50%]
+  Momentum-space transform [60%]
+  Momentum-space transform [70%]
+  Momentum-space transform [80%]
+  Momentum-space transform [90%]
+  Momentum-space transform [100%]
+  Momentum-space transform [DONE]
+Matrix/helicity Eikonal tables built in 8.142 s
+Saved matrix eikonal cache: /home/thelittlerock/sartrepp/graniitti_src/eikonal/MATRIX_N1_2212_2212_9612804724906001904.json
+MEikonal::S3CalcEikonalXS:
+
+ Total xs:      96.615 mb 
+ Inelastic xs:  71.159 mb 
+
+ Elastic xs:    25.456 mb 
+
+ Matrix diagnostic: max sigma(S)=0.999999864285, forward phi5 fraction=0.000e+00
+
+MEikonal::S3InitCutPomerons:
+P_cut[m= 1] = 0.5121588
+P_cut[m= 2] = 0.2026568
+P_cut[m= 3] = 0.1111631
+P_cut[m= 4] = 0.0680473
+P_cut[m= 5] = 0.0430387
+P_cut[m= 6] = 0.0269873
+P_cut[m= 7] = 0.0163663
+P_cut[m= 8] = 0.0094597
+P_cut[m= 9] = 0.0051696
+P_cut[m=10] = 0.0026610
+P_cut[m=11] = 0.0012887
+P_cut[m=12] = 0.0005874
+P_cut[m=13] = 0.0002523
+P_cut[m=14] = 0.0001023
+P_cut[m=15] = 0.0000393
+P_cut[m=16] = 0.0000143
+P_cut[m=17] = 0.0000049
+P_cut[m=18] = 0.0000016
+P_cut[m=19] = 0.0000005
+P_cut[m=20] = 0.0000002
+P_cut[m=21] = 0.0000000
+P_cut[m=22] = 0.0000000
+P_cut[m=23] = 0.0000000
+P_cut[m=24] = 0.0000000
+--------------------------
+P_cut[SUM ] = 1.0000000
+Mean number of cut Pomerons: <m | m>0> = 2.191
+Minimum effective opacity = 2.714305e-07
+Omitted m >= 25 tail fraction = 2.577751e-10
+
+
+Generic setup:
+
+Output file:            /home/thelittlerock/sartrepp/data/graniitti/smoke/lhcb_benchmark
+Output format:          hepmc3
+Multithreading:         20
+Integrator:             VEGAS
+Number of events:       10000
+Parameter setup:        TUNE0
+Generation mode:        weighted
+
+InitMultiMemory: Generating unique seeds with 'method' = 'increment'
+InitMultiMemory: Note: for grid/HPC usage, use sufficiently large spacing between job (node) main seeds so incremented thread seeds do not overlap between jobs.
+
+Thread [  0] : RNG seed =    1277076 
+Thread [  1] : RNG seed =    1277177 
+Thread [  2] : RNG seed =    1277278 
+Thread [  3] : RNG seed =    1277379 
+Thread [  4] : RNG seed =    1277480 
+Thread [  5] : RNG seed =    1277581 
+Thread [  6] : RNG seed =    1277682 
+Thread [  7] : RNG seed =    1277783 
+Thread [  8] : RNG seed =    1277884 
+Thread [  9] : RNG seed =    1277985 
+Thread [ 10] : RNG seed =    1278086 
+Thread [ 11] : RNG seed =    1278187 
+Thread [ 12] : RNG seed =    1278288 
+Thread [ 13] : RNG seed =    1278389 
+Thread [ 14] : RNG seed =    1278490 
+Thread [ 15] : RNG seed =    1278591 
+Thread [ 16] : RNG seed =    1278692 
+Thread [ 17] : RNG seed =    1278793 
+Thread [ 18] : RNG seed =    1278894 
+Thread [ 19] : RNG seed =    1278995 
+
+
+Process setup:
+
+- Random seed:      1277076
+- Initial state:    [p+ p+]
+- Energies:         [3500.0 3500.0] GeV
+- Constituent CMS:   7000.0 GeV
+- Process:          ygg[jpsi]<F> [Photoproduced vector meson | JMRT | ygg | ]
+
+Subprocess setup:
+
+- Pomeron loop screening:  true
+- Final state:             mu+ mu-
+- Proton N* excitation:    0  <elastic>
+
+
+-----------EL--------->
+     **    ||          
+     **    ||          
+     **    xx--------->
+     **    ||          
+     **    ||          
+-----------EL--------->
+
+
+Generation cuts:
+
+- Rap : System rapidity     [min, max] = [2.00, 4.50]     	(user) 
+- M   : System mass         [min, max] = [3.00, 3.80] GeV 	(user) 
+- Pt  : Forward leg         [min, max] = [0.00, 2.50] GeV 	(fixed/user) 
+--------------------------------------------------------------------------
+
+Fiducial cuts:
+
+- Not active
+
+PDG based
+- no cuts
+--------------------------------------------------------------------------
+
+Extra custom fiducial cuts:
+
+- Not active
+--------------------------------------------------------------------------
+
+VETO cuts:
+
+- Not active
+--------------------------------------------------------------------------
+
+Central system final state tree:
+
+\-->  M = 1.06E-01, W = 3.00E-19 (GeV) [<tau> = 2.2E-06 s] PDG = [-13 | mu+] [Q= 1, J=1/2] 
+\-->  M = 1.06E-01, W = 3.00E-19 (GeV) [<tau> = 2.2E-06 s] PDG = [ 13 | mu-] [Q=-1, J=1/2] 
+
+Final state symmetry factor (1/S = 1/1) applied at cross section level
+--------------------------------------------------------------------------
+
+VEGAS adaptation (minimum 8, maximum 30 rounds): 
+
+- dimension = 6
+- bins = 128
+- alpha = 1.25
+- ncall = 50000
+- rounds = 8
+- debug = -1
+- uniform_mix = 0.05
+- min_support = 10
+- max_support_calls = 1000000
+- max_rounds = 30
+- convergence_window = 3
+- ess_rel_tolerance = 0.1000
+- best_grid_choice = best
+- automatic_convergence = true
+
+[110.6 MB] round: 1/30 [ESS/N = 0.0000, support 50000/50000],  0.0 min ~ 3.4E+04 Hz 
+[110.6 MB] round: 2/30 [ESS/N = 0.0005, support 50000/50000],  0.0 min ~ 3.4E+04 Hz 
+[110.6 MB] round: 3/30 [ESS/N = 0.0060, support 50000/50000],  0.1 min ~ 3.5E+04 Hz 
+[110.6 MB] round: 4/30 [ESS/N = 0.1023, support 50000/50000],  0.1 min ~ 3.5E+04 Hz 
+[110.6 MB] round: 5/30 [ESS/N = 0.3233, support 50000/50000],  0.1 min ~ 3.5E+04 Hz 
+[110.6 MB] round: 6/30 [ESS/N = 0.4646, support 50000/50000],  0.1 min ~ 3.5E+04 Hz 
+[110.6 MB] round: 7/30 [ESS/N = 0.4847, support 50000/50000],  0.2 min ~ 3.5E+04 Hz 
+[110.6 MB] round: 8/30 [ESS/N = 0.5033, support 50000/50000],  0.2 min ~ 3.5E+04 Hz 
+VEGAS:: adaptation converged after 8 rounds, retaining best ESS/N = 0.5033 grid from round 8
+--------------------------------------------------------------------------
+VEGAS integration:
+
+- dimension = 6
+- bins = 128
+- debug = -1
+- uniform_mix = 0.05
+- min_samples = 100000
+- max_samples = 100000000
+- precision = 0.01
+--------------------------------------------------------------------------
+[110.7 MB] xs: 6.640E-10, err: 0.01674 [chi2/dof =  0.00, ESS/N = 0.4165],  0.4 min ~ 2.3E+02 Hz 
+[110.7 MB] xs: 6.681E-10, err: 0.01156 [chi2/dof =  0.29, ESS/N = 0.4279],  0.6 min ~ 3.0E+02 Hz 
+[110.7 MB] xs: 6.773E-10, err: 0.01693 [chi2/dof =  0.52, ESS/N = 0.1888],  0.7 min ~ 3.4E+02 Hz 
+[110.7 MB] xs: 6.778E-10, err: 0.01335 [chi2/dof =  0.50, ESS/N = 0.2191],  0.9 min ~ 3.7E+02 Hz 
+[110.7 MB] xs: 6.766E-10, err: 0.01121 [chi2/dof =  0.38, ESS/N = 0.2414],  1.1 min ~ 3.8E+02 Hz 
+[110.7 MB] xs: 6.712E-10, err: 0.00979 [chi2/dof =  1.42, ESS/N = 0.2582],  1.3 min ~ 3.9E+02 Hz 
+[110.7 MB] xs: 6.756E-10, err: 0.00869 [chi2/dof =  2.50, ESS/N = 0.2746],  1.4 min ~ 4.0E+02 Hz 
+[110.7 MB] xs: 6.755E-10, err: 0.00790 [chi2/dof =  2.15, ESS/N = 0.2858],  1.6 min ~ 4.1E+02 Hz 
+[110.7 MB] xs: 6.758E-10, err: 0.00726 [chi2/dof =  1.91, ESS/N = 0.2968],  1.8 min ~ 4.2E+02 Hz 
+[110.7 MB] xs: 6.757E-10, err: 0.00673 [chi2/dof =  1.70, ESS/N = 0.3061],  2.0 min ~ 4.2E+02 Hz 
+[110.7 MB] xs: 6.726E-10, err: 0.00631 [chi2/dof =  2.36, ESS/N = 0.3132],  2.2 min ~ 4.2E+02 Hz 
+[110.7 MB] xs: 6.728E-10, err: 0.00594 [chi2/dof =  2.17, ESS/N = 0.3207],  2.3 min ~ 4.3E+02 Hz 
+[110.7 MB] xs: 6.724E-10, err: 0.00564 [chi2/dof =  2.00, ESS/N = 0.3262],  2.5 min ~ 4.3E+02 Hz 
+[110.7 MB] xs: 6.716E-10, err: 0.00538 [chi2/dof =  1.88, ESS/N = 0.3304],  2.7 min ~ 4.3E+02 Hz 
+[110.7 MB] xs: 6.718E-10, err: 0.00514 [chi2/dof =  1.75, ESS/N = 0.3355],  2.9 min ~ 4.3E+02 Hz 
+[110.7 MB] xs: 6.725E-10, err: 0.00492 [chi2/dof =  1.73, ESS/N = 0.3404],  3.1 min ~ 4.4E+02 Hz 
+[110.7 MB] xs: 6.717E-10, err: 0.00474 [chi2/dof =  1.68, ESS/N = 0.3439],  3.2 min ~ 4.4E+02 Hz 
+[110.7 MB] xs: 6.706E-10, err: 0.00457 [chi2/dof =  1.74, ESS/N = 0.3472],  3.4 min ~ 4.4E+02 Hz 
+[110.7 MB] xs: 6.704E-10, err: 0.00441 [chi2/dof =  1.65, ESS/N = 0.3510],  3.6 min ~ 4.4E+02 Hz 
+[110.7 MB] xs: 6.701E-10, err: 0.00427 [chi2/dof =  1.57, ESS/N = 0.3537],  3.8 min ~ 4.4E+02 Hz 
+
+VEGAS:: integration criteria reached after 100000 samples
+==========================================================================
+MC cross section summary:
+
+Fiducial cross section:    [6.701E-10 +- 2.864E-12] barn
+Sampling uncertainty:     0.427 %
+Reduced integration chi2: 1.572
+
+
+Analytic phase space volume:      3.971E-02 +- 0.000E+00 
+RATIO: MC/analytic:               1.000000 
+
+{1->2 LIPS}:                      3.971E-02 +- 0.000E+00  [ACTIVE part of integral / (2PI)]
+--------------------------------------------------------------------------
+
+Integration statistics:
+
+Performance                         Value  Unit
+-----------------------------  ----------  ----
+Integration samples                100000
+Integration runtime                226.11  s
+Integrand sampling frequency     4.42E+02  Hz
+
+Sampling                              Mean  Std / mean  Min positive     Maximum     ESS / N
+------------------------------  ----------  ----------  ------------  ----------  ----------
+Integrand f(x)                   6.559E-05   2.156E+00     6.427E-57   2.108E-02           -
+Proposal density q(x)            1.033E+05   1.385E+00     5.000E-02   1.143E+06           -
+Importance weight f(x) / q(x)    6.701E-10   1.352E+00     1.285E-55   1.442E-07   3.537E-01
+
+Event flow                  Passing rate  Denominator
+--------------------------  ------------  ---------------------
+Kinematics                     1.000E+00  all evaluations
+Fiducial cuts                  1.000E+00  passed kinematics
+Veto cuts                      1.000E+00  passed fiducial cuts
+Amplitude                      1.000E+00  amplitude evaluations
+--------------------------  ------------  ---------------------
+Total                          1.000E+00  all evaluations
+
+Failures                    Failure rate  Denominator
+--------------------------  ------------  ---------------------
+Amplitude                      0.000E+00  amplitude evaluations
+Technical                      0.000E+00  all evaluations
+
+
+** All values include phase space generation and fiducial (+ veto) cuts ** 
+==========================================================================
+MGraniitti::SaveVGRID: Saved MC integrator state to /home/thelittlerock/sartrepp/data/graniitti/smoke/lhcb_benchmark.vgrid
+
+Event generation:
+
+Output file:            /home/thelittlerock/sartrepp/data/graniitti/smoke/lhcb_benchmark
+Output format:          hepmc3
+Multithreading:         20
+Integrator:             VEGAS
+Number of events:       10000
+Parameter setup:        TUNE0
+Generation mode:        weighted
+
+[111.5 MB/0.01 GB] E:      5001, xs: 6.703E-10, err: 0.00415, 0.2/0.2 min ~ 4.4E+02 Hz 
+[111.5 MB/0.01 GB] E:      9950, xs: 6.698E-10, err: 0.00404, 0.4/0.0 min ~ 4.6E+02 Hz 
+==========================================================================
+<NOTICE>
+
+ZZZ    ZZ  ZZZZZZ  ZZZZZZZZ ZZ ZZZZZZ ZZZZZZZ  
+ZZZZ   ZZ ZZ    ZZ    ZZ    ZZ ZZ     ZZ       
+ZZ ZZ  ZZ ZZ    ZZ    ZZ    ZZ ZZ     ZZZZZ    
+ZZ  ZZ ZZ ZZ    ZZ    ZZ    ZZ ZZ     ZZ       
+ZZ   ZZZZ  ZZZZZZ     ZZ    ZZ ZZZZZZ ZZZZZZZ  
+
+You did WEIGHTED event generation:
+
+
+Effective Sample Size:    4111 [(sum_i w_i)^2 / sum_i w_i^2] 
+Relative ESS:             0.4111 (4111 / 10000) 
+
+Generation efficiency:    1 (10000 / 10000) 
+Weight overflow:          0.000E+00 (0 / 10000) 
+Generation runtime:       22.12 sec 
+Generation frequency:     4.52E+02 Hz 
+
+Outputfile size:          0.013 GB [/home/thelittlerock/sartrepp/data/graniitti/smoke/lhcb_benchmark.hepmc3] 
+==========================================================================
+
+MGraniitti::SaveVGRID: Saved MC integrator state to /home/thelittlerock/sartrepp/data/graniitti/smoke/lhcb_benchmark.vgrid
+[gr: done]
+~MGraniitti [DONE]

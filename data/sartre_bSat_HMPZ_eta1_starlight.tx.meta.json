@@ -1,0 +1,20 @@
+{
+  "input_files": [
+    "/home/thelittlerock/sartrepp/data/sartre_bSat_HMPZ_100k.root"
+  ],
+  "tree_name": "sartre_tree",
+  "output_file": "/home/thelittlerock/sartrepp/data/sartre_bSat_HMPZ_eta1_starlight.tx",
+  "format_mode": "starlight",
+  "precision": 6,
+  "eta_max": 1.0,
+  "pt_min": null,
+  "max_events": null,
+  "chunk_size": 25000,
+  "events_read": 100000,
+  "events_written": 6512,
+  "nonfinite_skipped": 0,
+  "prefilter_acceptance": 0.06512,
+  "output_size_mb": 0.86,
+  "elapsed_seconds": 0.089,
+  "read_rate_ev_per_s": 1123823.4
+}

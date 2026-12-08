@@ -233,6 +233,10 @@ html[data-theme="dark"] div.highlight-c\+\+ div.highlight,
 html[data-theme="dark"] div.highlight-python div.highlight,
 html[data-theme="dark"] div.highlight-ipython3 div.highlight,
 html[data-theme="dark"] div.highlight-ini div.highlight,
+html[data-theme="dark"] div.highlight-json div.highlight,
+html[data-theme="dark"] div.highlight-json5 div.highlight,
+html[data-theme="dark"] div.highlight-bash div.highlight,
+html[data-theme="dark"] div.highlight-sh div.highlight,
 html[data-theme="dark"] div.highlight-text div.highlight,
 html[data-theme="dark"] div[class*="highlight-"] pre,
 html[data-theme="dark"] pre {
@@ -248,6 +252,10 @@ html[data-theme="light"] div.cell_input,
 html[data-theme="light"] div.highlight-c\+\+,
 html[data-theme="light"] div.highlight-python,
 html[data-theme="light"] div.highlight-ini,
+html[data-theme="light"] div.highlight-json,
+html[data-theme="light"] div.highlight-json5,
+html[data-theme="light"] div.highlight-bash,
+html[data-theme="light"] div.highlight-sh,
 html[data-theme="light"] div.highlight-ipython3 {
   border-left: 4px solid #005f56 !important;
   border-top: none !important;

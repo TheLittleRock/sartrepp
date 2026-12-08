@@ -1,16 +1,23 @@
 format: jb-book
 root: index
 parts:
-  - caption: "Simulation"
+  - caption: "Sartre 2 Simulation"
     chapters:
       - file: README.md
-        title: "Setup README"
-      - file: 05_sartre_upc_kinematic_fix
+        title: "Sartre Setup & Installation"
+      - file: sartre_upc_kinematic_fix
         title: "Sartre Setup Fix"
-      - file: 07_sartre_simulation_analysis_and_plots
+      - file: sartre_simulation_analysis_and_plots
         title: "Sartre J/ψ Simulation"
-      - file: 08_sartre_to_starlight_embedding_conversion
+      - file: sartre_to_starlight_embedding_conversion
         title: "Sartre to STARlight (TX) Conversion"
+
+  - caption: "Graniitti v1.5 Simulation"
+    chapters:
+      - file: graniitti_README.md
+        title: "Graniitti Setup & Installation"
+      - file: graniitti_elastic_baseline
+        title: "Graniitti Stage 1: Elastic J/ψ Baseline"
 
   - caption: "Official Sartre 2 Documentation"
     chapters:
@@ -28,4 +35,3 @@ parts:
         title: "Sartre Event Record Structure"
       - file: sartre_docs/07_code_modifications_summary
         title: "Code modifications summary"
-

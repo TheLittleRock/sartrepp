@@ -1,0 +1,12 @@
+# GRANIITTI v1.5 GCC 15 / C++20 Compatibility Patch
+#
+# Target System: Ubuntu 26.04 LTS (x86_64)
+# Compiler: g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+# C++ Standard: C++20 (-std=c++20)
+# HepMC3: 3.3.1 (with bundled hepmc3-heavy-ion.patch)
+# LHAPDF: 6.5.5
+# GRANIITTI: v1.500 (commit 63ecff2b72ed16d80d5389955bdd124dd447468b)
+#
+# Result: ZERO code modifications required.
+# All C++20 headers, template specializations, and CMake configurations
+# compiled cleanly out-of-the-box under GCC 15.2.0 without syntax errors.
